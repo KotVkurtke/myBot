@@ -1,3 +1,2 @@
-python-telegram-bot
-aiogram
-requests
+pyTelegramBotAPI
+tg-sqlite-sync
